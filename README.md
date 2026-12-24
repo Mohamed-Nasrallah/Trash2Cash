@@ -94,7 +94,6 @@ BREVO_SANDBOX=false
 Seeded admin:
 
 - Email: `admin@trash2cash.local`
-- Password: `Admin@12345`
 
 Use the registration page to create a member account for the demo.
 
