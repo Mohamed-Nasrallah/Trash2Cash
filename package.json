@@ -1,0 +1,13 @@
+{
+  "name": "trash2cash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trash2Cash recycling platform with HTML, CSS, browser JavaScript, Express and SQL Server.",
+  "scripts": {
+    "install:all": "npm ci --prefix backend",
+    "test": "npm test --prefix backend",
+    "dev": "node scripts/run-local.mjs",
+    "start": "npm run start --prefix backend",
+    "build": "node scripts/build.mjs"
+  }
+}

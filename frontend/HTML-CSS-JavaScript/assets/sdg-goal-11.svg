@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">SDG 11 Sustainable Cities and Communities</title>
+  <desc id="desc">Sustainable city buildings with trees and clean mobility paths.</desc>
+  <defs>
+    <linearGradient id="accent11" x1="52" x2="276" y1="31" y2="187" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23c7bd"/>
+      <stop offset="1" stop-color="#63d471"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="18" fill="#101816"/>
+  <path d="M0 146c45-24 77-11 122-30 50-22 89-57 198-30v134H0z" fill="url(#accent11)" opacity=".18"/>
+  <rect x="38" y="32" width="76" height="44" rx="12" fill="url(#accent11)"/>
+  <text x="76" y="64" text-anchor="middle" fill="#07100a" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="900">11</text>
+  <g transform="translate(66 52)">
+    <rect x="0" y="54" width="57" height="81" rx="12" fill="#f6fbf4"/>
+    <rect x="76" y="22" width="70" height="113" rx="12" fill="#63d471"/>
+    <rect x="165" y="70" width="45" height="65" rx="12" fill="#23c7bd"/>
+    <g fill="#10130f" opacity=".65">
+      <rect x="16" y="71" width="10" height="10" rx="2"/>
+      <rect x="34" y="71" width="10" height="10" rx="2"/>
+      <rect x="16" y="94" width="10" height="10" rx="2"/>
+      <rect x="34" y="94" width="10" height="10" rx="2"/>
+      <rect x="93" y="41" width="11" height="11" rx="2"/>
+      <rect x="118" y="41" width="11" height="11" rx="2"/>
+      <rect x="93" y="67" width="11" height="11" rx="2"/>
+      <rect x="118" y="67" width="11" height="11" rx="2"/>
+    </g>
+  </g>
+  <path d="M54 186h214" stroke="#f6fbf4" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+  <g>
+    <circle cx="58" cy="162" r="18" fill="#63d471"/>
+    <rect x="54" y="174" width="8" height="22" rx="4" fill="#f6fbf4"/>
+    <circle cx="267" cy="162" r="18" fill="#ffb84d"/>
+    <rect x="263" y="174" width="8" height="22" rx="4" fill="#f6fbf4"/>
+  </g>
+</svg>

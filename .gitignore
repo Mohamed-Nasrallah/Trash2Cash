@@ -1,0 +1,22 @@
+# secrets
+.env
+backend/.env
+frontend/.env
+
+# dependencies and builds
+node_modules/
+frontend/dist/
+
+# logs
+*.log
+*.err
+*.out
+
+# unrelated large media
+*.mp4
+annotated_*.jpg
+manual_circle_preview.jpg
+frontend/*-check.png
+
+# python cache
+__pycache__/

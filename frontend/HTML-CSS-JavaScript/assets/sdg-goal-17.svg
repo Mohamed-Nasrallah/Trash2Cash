@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">SDG 17 Partnerships for the Goals</title>
+  <desc id="desc">Connected partnership network and handshake in green, teal, and warm accent colors.</desc>
+  <defs>
+    <linearGradient id="accent17" x1="44" x2="278" y1="30" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23c7bd"/>
+      <stop offset=".62" stop-color="#63d471"/>
+      <stop offset="1" stop-color="#ffb84d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="18" fill="#101719"/>
+  <circle cx="170" cy="112" r="76" fill="url(#accent17)" opacity=".14"/>
+  <rect x="38" y="32" width="76" height="44" rx="12" fill="url(#accent17)"/>
+  <text x="76" y="64" text-anchor="middle" fill="#07100a" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="900">17</text>
+  <g stroke="#f6fbf4" stroke-width="7" stroke-linecap="round" opacity=".65">
+    <path d="M126 67l47-28 51 30"/>
+    <path d="M124 153l49 28 51-28"/>
+    <path d="M126 67v86"/>
+    <path d="M224 69v84"/>
+    <path d="M173 39v142"/>
+    <path d="M126 67l98 86"/>
+    <path d="M224 69l-100 84"/>
+  </g>
+  <circle cx="173" cy="39" r="16" fill="#63d471"/>
+  <circle cx="126" cy="67" r="16" fill="#23c7bd"/>
+  <circle cx="224" cy="69" r="16" fill="#ffb84d"/>
+  <circle cx="124" cy="153" r="16" fill="#63d471"/>
+  <circle cx="224" cy="153" r="16" fill="#23c7bd"/>
+  <circle cx="173" cy="181" r="16" fill="#ffb84d"/>
+  <path d="M130 112c13-15 27-15 42 0 15-15 30-15 45 0" fill="none" stroke="#f6fbf4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M134 113l27 24M214 113l-27 24" stroke="#f6fbf4" stroke-width="12" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">SDG 12 Responsible Consumption and Production</title>
+  <desc id="desc">Circular recycling arrows around responsible product packaging.</desc>
+  <defs>
+    <linearGradient id="accent12" x1="42" x2="279" y1="30" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63d471"/>
+      <stop offset=".55" stop-color="#23c7bd"/>
+      <stop offset="1" stop-color="#ffb84d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="18" fill="#151711"/>
+  <circle cx="168" cy="112" r="78" fill="url(#accent12)" opacity=".14"/>
+  <rect x="38" y="32" width="76" height="44" rx="12" fill="url(#accent12)"/>
+  <text x="76" y="64" text-anchor="middle" fill="#07100a" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="900">12</text>
+  <path d="M106 94c16-42 75-58 116-28" fill="none" stroke="#63d471" stroke-width="13" stroke-linecap="round"/>
+  <path d="M219 65l29 1-14 25" fill="none" stroke="#63d471" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M231 131c-16 42-75 58-116 28" fill="none" stroke="#23c7bd" stroke-width="13" stroke-linecap="round"/>
+  <path d="M118 158l-29-1 14-25" fill="none" stroke="#23c7bd" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="137" y="82" width="62" height="72" rx="14" fill="#f6fbf4"/>
+    <path d="M153 82h30l-8-17h-14z" fill="#ffb84d"/>
+    <path d="M154 105h29M154 126h29" stroke="#10130f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <rect x="64" y="139" width="38" height="29" rx="9" fill="#23c7bd"/>
+  <rect x="246" y="45" width="34" height="34" rx="9" fill="#63d471"/>
+</svg>

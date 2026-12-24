@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1713" />
+    <meta
+      name="description"
+      content="Turn sorted waste into pickups, points, and visible impact with Trash2Cash."
+    />
+    <title>Trash2Cash — Recycling that pays back</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="stylesheet" href="analytics.css" />
+    <script type="module" src="javascript/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Sparkles"></use></svg></span> Trash2Cash</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Menu"></use></svg></button>
+      <nav id="navigation">
+<a href="#home">Home</a><a href="#plans">Plans</a>
+<a class="member-link" href="#dashboard"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#LayoutDashboard"></use></svg>Dashboard</a>
+<a class="member-link" href="#leaderboard"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Trophy"></use></svg>Leaderboard</a>
+<a class="member-link" href="#book"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#CalendarDays"></use></svg>Book Pickup</a>
+<a class="member-link" href="#track"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#BarChart3"></use></svg>Track</a>
+<a class="member-link" href="#rewards"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Gift"></use></svg>Rewards</a>
+<a class="member-link" href="#profile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#UserRound"></use></svg>Profile</a>
+<a class="member-link" href="#admin"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Shield"></use></svg>Admin</a>
+</nav>
+<button id="theme" class="btn small" aria-label="Switch theme"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Sun"></use></svg><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#Moon"></use></svg></button>
+      <div class="account-actions" id="account-actions"></div>
+    </header>
+    <main id="app" aria-live="polite"><div class="loading">Loading Trash2Cash…</div></main>
+    <div id="toast" role="status" class="toast" hidden></div>
+    <template id="login-template"
+      ><div class="wrap auth-layout">
+        <form class="panel auth-card" id="login-form">
+          <span class="eyebrow">Welcome back</span>
+          <h1>Sign in</h1>
+          <div id="form-error"></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label>Email</label><input name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field full">
+              <label>Password</label
+              ><input name="password" type="password" autocomplete="current-password" required /><button
+                class="btn"
+                type="button"
+                data-password-toggle
+                aria-pressed="false"
+                aria-label="Show password"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12Q12 -3 22 12Q12 27 2 12Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-actions"><button class="btn primary" type="submit">Enter dashboard →</button></div>
+          <p class="form-note">New here? <a href="#register">Create an account</a></p>
+        </form>
+      </div></template
+    >
+    <template id="register-template"
+      ><div class="wrap auth-layout">
+        <form class="panel auth-card" id="register-form">
+          <span class="eyebrow">Create your recycling profile</span>
+          <h1>Join Trash2Cash</h1>
+          <div id="form-error"></div>
+          <div class="form-grid">
+            <div class="field">
+              <label>Full name</label><input name="full_name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label>Email</label><input name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field"><label>Phone</label><input name="phone" autocomplete="tel" required /></div>
+            <div class="field">
+              <label>Plan</label
+              ><select name="plan_id" required></select>
+            </div>
+            <div class="field full">
+              <label>Address</label><input name="address" autocomplete="street-address" required />
+            </div>
+            <div class="field full">
+              <label>Password (at least 8 characters with a letter, a number, and a symbol)</label
+              ><input
+                name="password"
+                type="password"
+                minlength="8"
+                pattern="(?=.*\p{L})(?=.*\p{Nd})(?=.*[\p{P}\p{S}]).*"
+                autocomplete="new-password"
+                required
+              /><button
+                class="btn"
+                type="button"
+                data-password-toggle
+                aria-pressed="false"
+                aria-label="Show password"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12Q12 -3 22 12Q12 27 2 12Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-actions"><button class="btn primary" type="submit">Create account →</button></div>
+          <p class="form-note">Already registered? <a href="#login">Sign in</a></p>
+        </form>
+      </div></template
+    >
+    <template id="booking-template"
+      ><div class="wrap page">
+        <header class="page-head">
+          <span class="eyebrow">Book pickup</span>
+          <h1>Submit a bag, then reserve a pickup slot.</h1>
+          <p>Minimum total bag weight: 1 kg.</p>
+        </header>
+        <div class="dash-grid">
+          <section class="panel">
+            <span class="eyebrow">Step 1</span>
+            <h2>Your recyclable bag</h2>
+            <div id="bag-items" class="bag-items"></div>
+            <button class="btn" id="add-item">＋ Add category</button>
+            <div class="button-row">
+              <button class="btn" id="quote">Get points estimate</button
+              ><button class="btn primary" id="submit-bag">Submit bag</button>
+            </div>
+            <div id="quote-result"></div>
+            <div id="pending"></div>
+          </section>
+          <form class="panel" id="booking-form">
+            <span class="eyebrow">Step 2</span>
+            <h2>Pickup details</h2>
+            <div class="form-grid">
+              <div class="field full">
+                <label>Service area</label
+                ><select name="area_id" required>
+                  <option value="">Choose service area</option>
+                </select>
+              </div>
+              <div class="field"><label>Date</label><input type="date" name="pickup_date" required /></div>
+              <div class="field">
+                <label>Time (Cairo)</label><input type="time" name="pickup_time" required />
+              </div>
+              <div class="field full">
+                <label>Link Address</label
+                ><input
+                  type="text"
+                  inputmode="url"
+                  name="address"
+                  placeholder="Paste a Google Maps link"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-actions"><button class="btn primary">Schedule pickup →</button></div>
+          </form>
+        </div>
+      </div></template
+    >
+  </body>
+</html>
